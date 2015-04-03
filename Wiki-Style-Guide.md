@@ -12,7 +12,7 @@ https://github.com/hueniverse/hueniversity/issues/105
 ## Style Recommendations
  * Use markup lists, do not put numbers in lists. For example,
    see @AdriVanHoudt example here: 
-   https://github.com/hueniverse/hueniversity/wiki/3.1-Start to have clear step by step aprouch.
+   https://github.com/hueniverse/hueniversity/wiki/3.1-Start to have clear step by step approach.
 
  * Naming of Assignments<br/>
    <b>Assignment number</b> then <b>sub-number</b> then <b>assignment-name</b> format.<br/>
