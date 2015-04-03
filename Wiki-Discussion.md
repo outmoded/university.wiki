@@ -22,7 +22,8 @@ Below are some suggestions.<br/>
 2. Naming a Guide<br/>
 <b>Assignment number</b> then <b>sub-number</b> then <b>assignment-name</b> format.<br/>
 For example, if we use this format the menu would look like the below which would allow readers
-to easily navigate.<br/>
+to easily navigate.<br/><br/>
+
 <pre>
 4. Assignment
 4.1 sub-title
