@@ -12,7 +12,7 @@ The result would be an amazing resource.
 
 <b>What is our wiki about?</b><br/>
 Please contribute your thoughts :-)<br/>
-[Issue: Wiki Discussion ](https://github.com/hueniverse/hueniversity/issues/105)
+See: [Issue: Wiki Discussion ](https://github.com/hueniverse/hueniversity/issues/105)<br/>
 See: [Wiki Style Guide](https://github.com/hueniverse/hueniversity/wiki/Wiki-Style-Guide)<br/>
 
 Below are some suggestions.<br/>
