@@ -3,6 +3,7 @@ THIS DOCUMENT IS STILL BEING DEVELOPED.<br/>
 Based on discussion with @AdriVanHoudt,  @gyaresu, and @zoe-1,  
 so far these are the basic guidelines for the wiki.  Please make suggestions 
 here: <br/>
+https://github.com/hueniverse/hueniversity/issues/105
 
 ## Purpose of Wiki
    The purpose of the wiki is guide someone to complete hueniversity assignments<br/>
