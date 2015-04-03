@@ -12,12 +12,13 @@ The result would be an amazing resource.
 
 <b>What is our wiki about?</b><br/>
 Please contribute your thoughts :-)<br/>
+See: [Wiki Style Guide](https://github.com/hueniverse/hueniversity/wiki/Wiki-Style-Guide)<br/>
 Below are some suggestions.<br/>
 ## Two types of content: <br/>
 1. Guides to the assignments.<br/>
 2. FAQ and Important Issues.<br/><br/>
 
-[Wiki Style Guide](https://github.com/hueniverse/hueniversity/wiki/Wiki-Style-Guide)<br/>
+
 ### 1. Guides
 1. A Guide for Each Assignment<br/>
 2. Naming a Guide<br/>
