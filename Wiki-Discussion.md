@@ -48,6 +48,9 @@ to easily navigate.<br/>
 
 ### 2 FAQ and Important Issues
 
+Note: Based on discussion with @AdriVanHoudt there will not be a separate FAQ section.
+Most likely this will be moved into the assignment. So far, we all feel the 
+focus of the wiki is going to be the assignments and nothing else. <br/><br/>
 1. Naming<br/>
 <b>99</b> then <b>sub-number</b> then <b>issue-name</b> format.<br/>
 Use 99 here so it will keep the issues at the bottom of our menu navigation<br/>
