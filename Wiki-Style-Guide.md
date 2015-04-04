@@ -6,8 +6,8 @@ here: <br/>
 https://github.com/hueniverse/hueniversity/issues/105
 
 ## Purpose of Wiki
-   The purpose of the wiki is guide someone to complete hueniversity assignments<br/>
-   and review the important concepts learned in each assignment. 
+   The purpose of the wiki is to guide someone to complete hueniversity assignments<br/>
+   and review important concepts of each assignment. 
 
 ## Style Recommendations
  * Use markup lists, do not put numbers in lists. For example,
