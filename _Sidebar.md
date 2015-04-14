@@ -1,3 +1,7 @@
+**Assignment 1**
+
+**Assignment 2**
+
 **Assignment 3**
 
  * [[3.0 Objectives]]
