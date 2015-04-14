@@ -1,6 +1,10 @@
 **Assignment 1**
 
+ * [[1.0 Objectives]]
+
 **Assignment 2**
+
+ * [[2.0 Objectives]]
 
 **Assignment 3**
 
