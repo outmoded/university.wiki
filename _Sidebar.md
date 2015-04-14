@@ -6,4 +6,6 @@
  * [[3.3 Install Packages]]
  * [[3.4 Refactor startup process]]
  * [[3.5 Testing with lab and code]]
+
+**[[Wiki Style Guide]]**
  
