@@ -15,5 +15,9 @@
  * [[3.4 Refactor startup process]]
  * [[3.5 Testing with lab and code]]
 
+**Assignment 4**
+
+ * [[4.0 Objectives]]
+
 **[[Wiki Style Guide]]**
  
