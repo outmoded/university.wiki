@@ -27,5 +27,9 @@
 
  * [[6.0 Objectives]]
 
+**Assignment 7**
+
+ * [[7.0 Objectives]]
+
 **[[Wiki Style Guide]]**
  
