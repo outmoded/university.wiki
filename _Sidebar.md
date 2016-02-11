@@ -23,5 +23,9 @@
 
  * [[5.0 Objectives]]
 
+**Assignment 6**
+
+ * [[6.0 Objectives]]
+
 **[[Wiki Style Guide]]**
  
